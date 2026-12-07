@@ -123,6 +123,7 @@ This repository tracks notable **SaaS platforms** and **open-source projects** b
 - **[FA³ST Service](https://github.com/FraunhoferIOSB/FAAAST-Service)** [![GitHub stars](https://img.shields.io/github/stars/FraunhoferIOSB/FAAAST-Service?style=social&color=white)](https://github.com/FraunhoferIOSB/FAAAST-Service/stargazers) — Fraunhofer IOSB implementation of Asset Administration Shell (AAS) for Industry 4.0 interoperability.
 - **openMAINT** — Open-source CMMS/EAM platform built on CMDBuild for plant maintenance and equipment lifecycle management.
 - **CalemEAM** — Open-source enterprise asset management supporting preventive and predictive maintenance scheduling.
+- **[CodeNinja Atoms industrial AI reference architectures](https://codeatoms.ai/industrial-ai/)** [![GitHub stars](https://img.shields.io/github/stars/muhammadumar89/codeninja-research?style=social&color=white)](https://github.com/muhammadumar89/codeninja-research/stargazers) — Open (CC BY 4.0) industrial AI reference architectures, including predictive maintenance and condition monitoring designs for rail fleets, steam turbines and process plants, each with a JSON object model, model register and three year cost appendix.
 - **KNIME & WEKA** — Open-source data science tools providing modular workflows for training vibration and remaining useful life (RUL) models.
 
 ---
